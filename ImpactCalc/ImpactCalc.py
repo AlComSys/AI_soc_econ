@@ -144,7 +144,7 @@ def on_click_getmanual(event=None):
 
 # главное окно
 root = tk.Tk()
-root.title("Potential AI impact v6.0")
+root.title("Potential AI impact v6.1")
 root.geometry("600x350")
 root.resizable(False, False)
 
@@ -170,7 +170,7 @@ additionalframe.pack(side="left", fill="both", expand=True, padx=40, pady=10)
 label1 = tk.Label(mainframe, text="Категория задачи", font=("Arial", 10))
 label1.pack()
 
-combo = ttk.Combobox(mainframe, values=["Оптимизация", "Прогнозирование", "Распознование", "Логистика", "Комбинаторный поиск"], width=22)
+combo = ttk.Combobox(mainframe, values=["Оптимизация", "Прогнозирование", "Распознавание", "Логистика", "Комбинаторный поиск"], width=22)
 combo.current(0)
 combo.pack(pady=(0, 20))
 combo.bind("<<ComboboxSelected>>", on_combo_change)
